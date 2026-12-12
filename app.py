@@ -22,13 +22,12 @@ st.write(
 )
 
 
+
 @st.cache_data
 def load_data():
-    
-data = pd.read_csv(
-    'https://raw.githubusercontent.com/arshad-perampalli/Sales-Prediction/a406b7b99e9c038ed32345ef34ca0b0593566b01/Advertising.csv'
-)
-
+    data = pd.read_csv(
+        "https://raw.githubusercontent.com/arshad-perampalli/Sales-Prediction/a406b7b99e9c038ed32345ef34ca0b0593566b01/Advertising.csv"
+    )
     return data
 
 data = load_data()
